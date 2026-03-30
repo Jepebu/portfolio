@@ -1,0 +1,36 @@
+/* Base Resets & Custom Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Accordion Specifics */
+.skill-category {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.skill-category:hover {
+    color: #2563eb; /* Tailwind blue-600 */
+}
+
+.skill-list {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out, opacity 0.3s ease-in-out;
+    opacity: 0;
+}
+
+.skill-list.open {
+    max-height: 500px;
+    opacity: 1;
+    margin-top: 0.75rem;
+}
+
+.arrow {
+    transition: transform 0.3s ease;
+}
+
+.open .arrow {
+    transform: rotate(90deg);
+}
